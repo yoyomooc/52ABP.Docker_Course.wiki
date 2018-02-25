@@ -7,7 +7,7 @@
  
 ## Docker目录：
 
-[0.0Ubuntu服务器准备一台](/HOME/Docker/1_Ready_Ubuntu.md)
+[0.0Ubuntu服务器准备一台](/wiki/Docker/1_Ready_Ubuntu.md)
  
 [1.0安装Docker](/HOME/Docker/2_Install_Docker.md)
  
