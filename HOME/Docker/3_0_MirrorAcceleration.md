@@ -12,7 +12,7 @@ https://www.docker-cn.com/registry-mirror
 ```
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://eb6b43a6.m.daocloud.io
 ```
-![image.png](.attachments/image-80e5838f-612f-4927-91f9-c617b99e76bc.png)
+![image.png](/.attachments/image-80e5838f-612f-4927-91f9-c617b99e76bc.png)
 这里执行完毕后，需要重启下Docker服务。
 ```
 sudo systemctl restart docker.service

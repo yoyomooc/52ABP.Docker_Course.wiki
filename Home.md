@@ -3,17 +3,17 @@
 学习之前建议您通读下本页文档。
 
 ## 推荐的Vs插件，可以选择性安装
-[角落的开发工具集之Vs（Visual Studio)2017插件推荐](/HOME/VisualStudio/VisualStudio_Tools_recommend)
+[角落的开发工具集之Vs（Visual Studio)2017插件推荐](/HOME/VisualStudio/VisualStudio_Tools_recommend.md)
  
 ## Docker目录：
 
-[0.0Ubuntu服务器准备一台](/HOME/Docker/1_Ready_Ubuntu)
+[0.0Ubuntu服务器准备一台](/HOME/Docker/1_Ready_Ubuntu.md)
  
-[1.0安装Docker](/HOME/Docker/2_Install_Docker)
+[1.0安装Docker](/HOME/Docker/2_Install_Docker.md)
  
-[2.0快速体验下Docker-搭建博客](/HOME/Docker/3_0_MirrorAcceleration)
+[2.0快速体验下Docker-搭建博客](/HOME/Docker/3_0_MirrorAcceleration.md)
 
-[2.1Docker常用命令](/HOME/Docker/3_1Docker_Common_Commands)
+[2.1Docker常用命令](/HOME/Docker/3_1Docker_Common_Commands.md)
  
 
 # 讲师介绍
@@ -23,12 +23,11 @@
 
 # 视频教程
 配合视频教程使用最佳，视频教程地址：
-
-百度传课： https://chuanke.baidu.com/s3735870.html
+ 腾讯课堂： https://52abp.ke.qq.com/
 
 网易云课堂：http://study.163.com/provider/400000000309007/index.htm
 
-腾讯课堂： https://52abp.ke.qq.com/
+
 
 ps: 三个地方的课程都是一致的，但是网易和腾讯课堂会因为审核周期的问题，导致上架会比较缓慢。请知悉。
 
